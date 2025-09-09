@@ -1,0 +1,8 @@
+If you do not have cv2
+pip install opencv-python
+
+If you do not have cvzone
+pip install cvzone
+
+If you do not have numpy
+pip install numpy
